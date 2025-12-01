@@ -1,0 +1,5 @@
+Assignment:
+1. Write 5 different functions and show us various use in your program. (Real life problem)
+
+# Submit before call time.
+# Submit in this post comment for convenient. (Best Practice)

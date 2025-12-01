@@ -1,0 +1,4 @@
+Assignment:
+1. Write a multi-line string and dynamically convert to all 6 methods.
+2. Write few f-string and format method examples.
+3. Suppose you have a sentence. Count the length of that sentence and print the number.

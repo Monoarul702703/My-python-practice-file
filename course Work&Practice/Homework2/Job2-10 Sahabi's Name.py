@@ -1,0 +1,11 @@
+# 10 Sahabi's names
+print("1-Hazrat Abu Bokor")
+print("2-Hazrat Ali Ibne Radiallahu")
+print("3-Hazrat Omor Faruk")
+print("4-Ibrarim Ibne Muhammod")
+print("5-Harat Hamja")
+print("6-Hazrat Jabir Ibne Abdullah")
+print("7-Hazrat Jayed bin aslam")
+print("8-Attab Ibne Asaid")
+print("9-Anas Ibne Malik")
+print("10-Hossain Ibne Sabit")

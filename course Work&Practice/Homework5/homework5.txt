@@ -1,0 +1,16 @@
+Assignment 
+
+1. logging system 
+2.GPA calculator 
+3.Age - based discount ERP logic 
+*( married ( 20%)
+*( Single (5%)
+*( friends (10%) 
+4. Leap year checking 
+5.1-20 all numbers even odd check 
+
+সবাই  সব work সময়  এর মধ্যে  সাবমিট করবা। কাজের প্রতি ডেডিকেটেড হও সবাই। আর যারা আগের গুলো বাকি আছে কভার করো দ্রুত সবাই  আগামী ক্লাসের পূর্বেই সব এসাইনমেন্ট জমা দাও। 
+
+সবাই নিয়মিত ক্লাসে যুক্ত হও।
+
+💻💻happy coding

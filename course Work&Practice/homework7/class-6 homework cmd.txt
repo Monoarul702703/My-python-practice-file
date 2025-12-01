@@ -1,0 +1,5 @@
+Assignment:
+Implement your 6 custom commands with this program. Make your own Command Prompt.
+
+Do not use any AI tool or and random code from the internet. Write you own logic, even if it doesn't make sense. 
+We just want to see your logic building capabilities.

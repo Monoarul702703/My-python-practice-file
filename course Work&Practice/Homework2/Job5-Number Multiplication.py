@@ -1,0 +1,11 @@
+# Number Multiplication
+print(88*5)
+print(2000*25)
+print(222*333)
+print(5558*2225)
+print(50*20)
+print(10*20)
+print(578*626)
+print(33*20)
+print(50*88)
+print(4444*5555)

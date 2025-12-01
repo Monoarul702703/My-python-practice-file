@@ -1,0 +1,12 @@
+Try...Except Assignment:
+
+1. ZeroDivisionError (e.g., 10/0)
+2. NameError (e.g., unknown_var)
+3. ValueError (e.g., int("abc"))
+4. FileNotFoundError (e.g., open("non_existent_file.txt"))
+5. IndexError (e.g., index_out_of_range = [1, 2, 3]; print(index_out_of_range[4]))
+6. KeyError (e.g., dict_key_error = {"key": "value"}; print(dict_key_error["nonexistent_key"]))
+7. ModuleNotFoundError (e.g., import non_existent_module)
+8. ImportError (e.g., try: import numpy; except ImportError: print("Numpy is not installed"))
+9. AssertionError (e.g., assert False, "This assertion will always fail")
+10. MemoryError (e.g., try: raise MemoryError("Out of memory!") except MemoryError as e: print(e))

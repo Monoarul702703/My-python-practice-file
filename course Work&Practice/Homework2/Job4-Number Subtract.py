@@ -1,0 +1,10 @@
+# Number Subtract
+print(1000-500)
+print(250-50)
+print(322-98)
+print(567-222)
+print(800-333)
+print(1000-5656)
+print(5235-8000)
+print(7000-555)
+print(5050-5300)

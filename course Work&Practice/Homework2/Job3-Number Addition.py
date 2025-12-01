@@ -1,0 +1,10 @@
+# Number Addition
+print(22+100)
+print(1000+500)
+print(2211+5655)
+print(8897+555)
+print(20+102)
+print(40+77)
+print(44+22)
+print(22+55)
+print(252+6056)

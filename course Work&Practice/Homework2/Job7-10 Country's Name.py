@@ -1,0 +1,11 @@
+#10Country's Name
+print("1-Bangladesh")
+print("2-Saudi Arabia")
+print("3-India")
+print("4-China")
+print("5-Japan")
+print("6-Qatar")
+print("7-Palestine")
+print("8-Afghanistan")
+print("9-Nepal")
+print("10-South Koria")
